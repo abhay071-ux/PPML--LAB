@@ -1,0 +1,6 @@
+s1= set(eval(input("Enter set elements")))
+s2= set(eval(input("Enter set elements")))
+print("The union is:", s1.union(s2))
+print("The intersection is",s1.intersection(s2))
+print("The difference is",s1.difference(s2))
+print("The symmetric difference",s1^s2)
